@@ -1,0 +1,19 @@
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider / VS
+.idea/
+.vscode/
+
+# Unity crash reports
+sysinfo.txt
